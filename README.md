@@ -41,3 +41,7 @@ This is a local educational demo. It includes prepared statements, output escapi
 ## Background
 
 Based on the Customer Management System database course project by Salma Morsy and Ahmed Gaber Younes Mohamed. The PHP application and schema have been cleaned up for this standalone demo. Orders currently contain one product each.
+
+## Application screenshots
+
+[View original course application screenshots](docs/report-screenshots/README.md)
